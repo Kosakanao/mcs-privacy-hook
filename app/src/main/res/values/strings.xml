@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_name">MCS Privacy Hook</string>
+    <string name="module_description">Block MCS/Nearx telemetry without touching OnePush transport</string>
+</resources>

@@ -1,0 +1,21 @@
+# Gradle / Android
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing / release artifacts
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab
+
+# OS / editor
+.DS_Store
+Thumbs.db
